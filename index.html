@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fisora_Creator</title>
+  <meta name="description" content="Fisora_Creator portfolio by A. Anthony Santhosh: clean, responsive websites for clients.">
+  <meta property="og:title" content="Fisora_Creator | Portfolio">
+  <meta property="og:description" content="Fisora_Creator portfolio by A. Anthony Santhosh: clean, responsive websites for clients.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b1220">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <script>try{var t=localStorage.getItem("theme")}catch(e){}document.documentElement.dataset.theme=t||"dark"</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Fisora_Creator, home"><img class="logo" src="images/logo.png" alt="" width="34" height="34"><span>Fisora_Creator</span></a>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About me</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#contact" class="nav-link nav-cta">Contact</a>
+    </nav>
+    <div class="head-tools">
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to dark theme">
+        <svg class="i-lamp" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1.1 1.2 1.1 2v.2h5v-.2c0-.8.5-1.5 1.1-2A6 6 0 0 0 12 3z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Side timeline (wide screens) -->
+  <div class="rail" aria-hidden="true">
+    <a href="#home" class="rail-home" data-rail="home" tabindex="-1">Home</a>
+    <a href="#about" data-rail="about" tabindex="-1">About me</a>
+    <a href="#skills" data-rail="skills" tabindex="-1">Skills</a>
+    <a href="#projects" data-rail="projects" tabindex="-1">Projects</a>
+    <a href="#services" data-rail="services" tabindex="-1">Services</a>
+    <a href="#contact" data-rail="contact" tabindex="-1">Contact</a>
+  </div>
+
+  <main id="main">
+    <noscript><p class="noscript">Please turn on JavaScript to see the skills, projects and services.</p></noscript>
+
+    <!-- HOME -->
+    <section class="hero" id="home" data-section>
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="hero-kicker">Hello, I'm</p>
+          <h1 class="hero-name">A. Anthony <span>Santhosh</span></h1>
+          <p class="hero-role">Founder & Developer</p>
+          <p class="hero-intro">I build simple, fast and good-looking websites for people and small businesses. Right now I'm studying Computer Science and turning what I learn into real projects.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#projects">View my work</a>
+            <a class="btn btn-line" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="photo-ring"></div>
+          <div class="photo-frame" id="photoFrame">
+            <img id="profileImg" src="images/profile.jpg" alt="Portrait of A. Anthony Santhosh" width="520" height="520">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" data-section>
+      <div class="wrap">
+        <div class="section-head"><h2>About me</h2></div>
+        <div class="about-grid" data-reveal>
+          <div class="about-card tilt prose">
+            <p class="lead">I'm a Computer Science student at St. Xavier's College who enjoys making things people can actually use.</p>
+            <p>I started with HTML and CSS and kept going because I like seeing an idea turn into a page you can open and click. I care about the small things: spacing, readable type, and a layout that feels calm on a phone and on a laptop.</p>
+            <p>I can also start a small business of creating websites. My brand name is <strong>Fisora_Creator</strong>, and I help clients bring their ideas online.</p>
+          </div>
+          <aside class="about-card tilt facts-card" aria-label="Brand details">
+            <div class="brand-row">
+              <span class="logo-wrap"><img class="logo" src="images/logo.png" alt="Fisora_Creator logo" width="64" height="64"></span>
+              <div><small>Brand name</small><strong>Fisora_Creator</strong></div>
+            </div>
+            <dl class="facts">
+              <div><dt>Studying</dt><dd>B.Sc. Computer Science</dd></div>
+              <div><dt>College</dt><dd>St. Xavier's College</dd></div>
+              <div><dt>Focus</dt><dd>Helping to build the website for the client</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills" data-section>
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Skills</h2>
+          <p class="muted">What I use to build.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="code-scene tilt">
+            <img src="images/skills-coder.jpg" alt="3D render of a developer in a black hoodie coding on a laptop at a desk, with code, chart and globe icons floating behind him" width="1400" height="787" loading="lazy">
+          </div>
+          <ul class="chips" id="skillList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects" data-section>
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Projects</h2>
+          <p class="muted">Websites I've designed and built. More are on the way.</p>
+        </div>
+        <div class="project-list" id="projectList"></div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section section-alt" id="services" data-section>
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Services</h2>
+          <p class="muted">I build websites for small businesses and individuals. Two simple plans to start with.</p>
+        </div>
+        <div class="plan-grid" id="planGrid"></div>
+        <p class="plan-note muted">My work is to give a solution to the client to build a website.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="brand-band" aria-label="About Fisora_Creator">
+      <div class="wrap">
+        <div class="band-emblem"><img class="logo" src="images/logo.png" alt="" width="52" height="52"></div>
+        <h2>A good website brings customers to you.</h2>
+        <p>Fisora_Creator builds clean, fast websites for small businesses and individuals, from a simple one-page site to a full multi-page brand website that looks good on every screen.</p>
+      </div>
+    </section>
+
+    <section class="section" id="contact" data-section>
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Contact</h2>
+          <p class="muted">Have a website in mind? Find me on Instagram.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <p class="contact-status"><span class="pulse" aria-hidden="true"></span>Open for new projects</p>
+            <h3 class="hello">Come say hello</h3>
+            <p class="muted">Follow my work and message me on Instagram. I reply to every message.</p>
+             <h3>Location : Tamilnadu</h3>
+            <ul class="contact-list" id="contactList"></ul>
+            <div class="social" id="socialRow" role="group" aria-label="Social links"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p class="foot-brand"><img class="logo" src="images/logo.png" alt="" width="24" height="24"><span>Fisora_Creator</span></p>
+    </div>
+  </footer>
+
+  <button class="totop" id="toTop" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 52 52" aria-hidden="true"><circle class="totop-track" cx="26" cy="26" r="22"/><circle class="totop-ring" cx="26" cy="26" r="22"/></svg>
+    <svg class="totop-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
